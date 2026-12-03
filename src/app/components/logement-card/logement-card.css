@@ -1,0 +1,21 @@
+.carte {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    max-width: 400px;
+    width: 100%;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    transition: transform .3s ease, box-shadow .3s ease;
+    box-shadow: 0 1px 3px rga(0, 0, 0, 0.88);
+}
+
+.lieu {
+    font-size: 18px;
+}
+
+.prix {
+    font-weight: bold;
+    color: red;
+}
